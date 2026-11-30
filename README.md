@@ -9,6 +9,51 @@ totals happen on desktop.
 does not do. `specs/tech-stack.md` holds the binding technical decisions, and
 `specs/roadmap.md` the order things get built in.
 
+## Course intro
+
+This is the repo for lessons from **Spec-Driven Development for Agentic AI**
+
+You can find the course at:
+- [Spec-Driven Development for Agentic AI - O'Reilly](https://learning.oreilly.com/course/specdriven-development-for/9780135995624/)
+- [Spec-Driven Development for Agentic AI - Pearson](https://www.informit.com/store/spec-driven-development-for-agentic-ai-video-course-9780135995570)
+
+## Promps
+
+The prompts are in the project: (https://github.com/ChrisPullToRefresh/sdd_prompts.git)
+
+## Tags
+
+- The Constitution
+  - Ran the create-constitution skill
+    **create-constitution-skill**
+- Feature Specification
+  - Run the feature-specification skill: break the phase into tasks
+    **create-feature-spec-skill**
+- Feature implementation
+  - Create the feature-implementation skill
+    **create-feature-implement-skill**
+  - Run the feature-implementation skill
+    **run-feature-implement-skill**
+- Advanced Feature Implementation
+  - Align and critique
+    **write-align-and-critique**
+    **run-align-and-critique**
+  - Auth with clerk
+    **auth-with-clerk**
+  - Finish version 0.1
+    **complete-v0.1**
+
+The available tags are:
+- **first-runnable-version**: at the end of **Introduction to Claude Code: Coding with Prompts - Create the first runnable version**
+- **with-create-branch-skill**: from **Introduction to Claude Code: Coding with Prompts - Build reusable workflows with skills**
+
+You can start your own repo from scratch or skip ahead using a tag:
+```
+git clone https://github.com/ChrisPullToRefresh/feedstock-vibe <optional-folder-name>
+git checkout <required-tag-name>
+```
+
+
 ## Running it locally
 
 Node is pinned by `.nvmrc`. `engines` pins the major to `24.x` and `.npmrc` sets
